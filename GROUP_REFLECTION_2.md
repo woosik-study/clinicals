@@ -82,4 +82,10 @@ Guiding questions:
 - Berry asks whether a tool can be repaired by an ordinary person. Updates after finals are undecided, and GitHub pauses the daily job after 60 days with no activity in the repo. Who can repair this site after we leave?
 - We know the limits of our numbers and readers do not. For example, one trial supplies 55.7% of the American Indian or Alaska Native participants in the breast cancer PPR. What do we owe readers before they see a number?
 
-[Write here]
+Early in the quarter we defined racism as prejudice plus power. I first applied the power part to institutions far from me. This project showed me that power also sits in quiet places, such as whoever decides what a public chart includes and what it leaves out. Our team held that power over every reader.
+
+We also knew things our readers could not see. The script we wrote with AI help ran cleanly and still undercounted the trials that reported no race. A second look at the results found the error, not the computer. Today our daily refresh publishes new numbers with only automated checks. Gates warns that once AI makes almost no mistakes, it will run "without a human checking in on it," and companies will want to let it. Because we know where our numbers are weak and readers do not, we owe them those limits before the numbers.
+
+Early in his essay, Gates names his financial ties to the technology industry and lets readers judge whether they cloud his view. Our AI disclosure follows the same idea. Berry wants a tool to be "repairable by a person of ordinary intelligence." Our site may fail that test after finals, because the team has not decided who will keep it running.
+
+This project changed how I see my role. As a computer scientist, I am responsible not only for code that runs, but for telling people where it can be wrong and who will fix it.
