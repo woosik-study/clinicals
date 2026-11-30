@@ -48,17 +48,9 @@ Guiding questions:
 
 [Write here]
 
-## Section 2: Representation (Saurabi)
+## Section 2: Representation (Saurabi Sakthivel)
 
-Target: about 230 words.
-
-Guiding questions:
-- Gates expects AI to help in healthcare, for example by catching a heart attack in time at a small hospital without a specialist. A group missing from trial data may also be missing from the data such tools learn from. Which groups are thinnest in our data? For example, 902 American Indian or Alaska Native participants appear in the type 2 diabetes trials used for PPR.
-- Trials record race and ethnicity separately, but SEER treats Hispanic as its own group, so some of our comparisons are approximate. Whose identity does a category system flatten?
-- You added type 2 diabetes and heart failure patient estimates on 11/21. What did working with estimates instead of exact counts mean for which groups we could represent?
-- The Data gaps page shows what is missing instead of hiding it. Does showing a gap count as representing a group?
-
-[Write here]
+Gates’s example of AI detecting a heart attack at a hospital without a specialist shows how it could improve access to healthcare, but those benefits depend on whose experiences inform the technology. In our trial data, White participants tend to dominate, while American Indian or Alaska Native and Native Hawaiian or Other Pacific Islander participants appear in smaller numbers. For example, only 902 American Indian or Alaska Native participants appear in the type 2 diabetes trials used for PPR. Although that count alone does not establish underrepresentation, small samples can make differences harder to identify. If similar gaps exist in AI training data, tools may overlook symptoms or patterns affecting these populations. Category systems can further flatten identities, particularly for Hispanic individuals who are also Black, Indigenous, Asian, or multiracial. Treating Hispanic ethnicity as a separate racial group misrepresents these overlapping identities and makes comparisons between datasets approximate. Working with patient estimates also required us to acknowledge uncertainty and differences in what sources reported. Smaller populations may have less precise estimates or no separate figures, limiting which comparisons we could responsibly make. Our Data gaps page makes these limitations visible, but acknowledging a group’s absence does not replace including its experiences. It helps users question whether findings apply equally to everyone. This connects to Gates’s point that AI’s benefits will not automatically be distributed equitably: broader access must be accompanied by inclusive data collection, evaluation across populations, and accountability for unequal performance.
 
 ## Section 3: Equity (Sneha)
 
