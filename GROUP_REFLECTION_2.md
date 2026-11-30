@@ -32,7 +32,7 @@ The Gates link was checked on 11/29/2026.
 | Title | Author | Published | Link |
 |---|---|---|---|
 | The turbulent AI era is here. The choices we make now are critical. | Bill Gates, Gates Notes | 2026-08-26 | https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make |
-| Why I Am Not Going to Buy a Computer | Wendell Berry | 1987, reprinted in Harper's with reader letters and Berry's reply | PDF on Canvas, Week 10 module |
+| Why I Am Not Going to Buy a Computer | Wendell Berry | 1987, reprinted in Harper's, 1988, with reader letters and Berry's reply | PDF on Canvas, Week 10 module |
 
 ---
 
