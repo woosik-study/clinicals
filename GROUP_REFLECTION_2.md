@@ -1,0 +1,85 @@
+# Group Reflection #2: Looking Back, Looking Forward
+
+**Due:** Monday 11/30 at 11:59pm, on Canvas under "Week 10 | Progress Report (PDF)"
+**Format:** one PDF for the group, worth 8 points. No word limit is stated, so we aim for about 1,000 words in total.
+
+## The prompt
+
+Exact wording from Canvas:
+
+> Looking back across the semester, from our early discussions of identity and oppression to this week's readings on the future of AI and society, how did your project engage with questions of power, representation, or equity? Having built and (hopefully) shared something real, what responsibility do you think technologists carry going forward, and how has this project changed how you think about your own role?
+
+**How it is graded:** depth of reflection and not a summary of what we built, real connection to course themes across the semester, and evidence that the whole group contributed.
+
+## How we write it
+
+- Each member writes one section below, about 230 words, so the total stays near 1,000 words.
+- Every section needs three things:
+  1. One concept from early in the course, such as our discussions of identity and oppression.
+  2. One Week 10 reading tied to a concrete decision in our project.
+  3. One or two closing sentences on how the project changed the way you see your own role.
+- Reflect, do not summarize. Readers of the PDF do not need a tour of the site.
+- Use our real decisions. They are recorded in [BACKLOG.md](BACKLOG.md) section 5 and in the Limitations section of [README.md](README.md).
+- Use at most one short direct quote per reading, with the author named. Put the rest in your own words.
+- Do not repeat sentences from [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md).
+- Sections are due **Monday 11/30 at 6pm**. We merge, check the length, and export the PDF by 11:59pm.
+- Submitted by: [name]
+
+## Readings to cite
+
+The Gates link was checked on 11/29/2026.
+
+| Title | Author | Published | Link |
+|---|---|---|---|
+| The turbulent AI era is here. The choices we make now are critical. | Bill Gates, Gates Notes | 2026-08-26 | https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make |
+| Why I Am Not Going to Buy a Computer | Wendell Berry | 1987, reprinted in Harper's with reader letters and Berry's reply | PDF on Canvas, Week 10 module |
+
+---
+
+## Section 1: Power (Sanjana)
+
+Target: about 230 words.
+
+Guiding questions:
+- Trial sponsors decide what gets reported. In our data, 35.8% of type 2 diabetes trials reported no race at all, and in every condition at least 16% used their own race categories. Who holds the power to make a group visible or invisible in a public database?
+- Gates argues that decisions about AI should come from a public democratic process with elected officials, health workers, and community leaders, and not from AI companies. Four students chose what our site charts and what it leaves out. Who was missing from our process?
+- The Compare page puts our site next to FDA Drug Trials Snapshots. A federal agency and a student team publish similar kinds of numbers with very different authority. What power does a small public site have, and what does it lack?
+- Which early course idea about power and oppression helps explain who decides how trial participants are counted?
+
+[Write here]
+
+## Section 2: Representation (Saurabi)
+
+Target: about 230 words.
+
+Guiding questions:
+- Gates expects AI to help in healthcare, for example by catching a heart attack in time at a small hospital without a specialist. A group missing from trial data may also be missing from the data such tools learn from. Which groups are thinnest in our data? For example, 902 American Indian or Alaska Native participants appear in the type 2 diabetes trials used for PPR.
+- Trials record race and ethnicity separately, but SEER treats Hispanic as its own group, so some of our comparisons are approximate. Whose identity does a category system flatten?
+- You added type 2 diabetes and heart failure patient estimates on 11/21. What did working with estimates instead of exact counts mean for which groups we could represent?
+- The Data gaps page shows what is missing instead of hiding it. Does showing a gap count as representing a group?
+
+[Write here]
+
+## Section 3: Equity (Sneha)
+
+Target: about 230 words.
+
+Guiding questions:
+- Berry's ninth standard says a new tool should not disrupt anything good that already exists, including family and community relationships. Some reader letters replied that he was relying on his wife's unpaid typing. Whose costs stay invisible in our project? Think of the people who give time and take risks in trials, and patients who appear in neither dataset.
+- Gates says AI can improve life for people at every income level, but it will not do that automatically. Our site is free and public, but it is written only in English and asks readers to understand ratios. Who benefits from it, and who is left out?
+- The Learn page explains PPR ranges below 0.8 and above 1.2, while our charts label no group. Is leaving the judgment to readers more equitable, or does it leave them to interpret the numbers alone?
+- Which early course idea about identity or oppression helps explain why equity has to be designed in?
+
+[Write here]
+
+## Section 4: Technologists' responsibility and looking forward (Woosik)
+
+Target: about 230 words.
+
+Guiding questions:
+- Our script, written with AI help, ran with no errors and still undercounted trials that reported no race. The daily refresh now publishes new numbers with only automated checks. Gates warns about AI that works without a human checking in. What should a person still check?
+- Gates names his own financial ties to the technology industry before making his argument. Our site discloses AI use in the footer of every page and on the About page. What else should readers know about who made the site?
+- Berry asks whether a tool can be repaired by an ordinary person. Updates after finals are undecided, and GitHub pauses the daily job after 60 days with no activity in the repo. Who can repair this site after we leave?
+- We know the limits of our numbers and readers do not. For example, one trial supplies 55.7% of the American Indian or Alaska Native participants in the breast cancer PPR. What do we owe readers before they see a number?
+
+[Write here]
