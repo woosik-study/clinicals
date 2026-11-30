@@ -59,8 +59,9 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 | Accessibility and phone check | Woosik | Week 8 | ✅ Done 11/17 | Link contrast, phone width, keyboard focus, and condition button roles fixed. Automated check (axe) finds no issues |
 | Invite instructor and TA as repo collaborators | Woosik | Week 8 | ❓ To check | Required for the final submission |
 | Progress Update #4 | All | Week 8 | ⚠️ Draft | Gantt chart and text are drafted. Decide who submits. |
-| Group Reflection #1 | All | Due 11/22 | ⚠️ Skeleton | [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md). Sections due 11/20, one per member. |
-| Group Reflection #2 and outreach email | All | Due 11/30 | ❌ | |
+| Group Reflection #1 | All | Due 11/22 | ✅ Written 11/21 | [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md). All four sections are in: Woosik 11/17, Sneha 11/20, Sanjana and Saurabi 11/21. |
+| Group Reflection #2 | All | Due 11/30 | ⚠️ Skeleton 11/29 | [GROUP_REFLECTION_2.md](GROUP_REFLECTION_2.md). Section 4 (Woosik) drafted. Sections 1 (Sanjana), 2 (Saurabi), and 3 (Sneha) are due Monday 11/30 at 6pm. |
+| Outreach email | All | Due 11/30, sent during Week 10 | ❌ | |
 | Team review and edits | All | Week 9 | ❌ | |
 | Final polish, submission, AI chat logs | All | Week 10 to Finals | ❌ | |
 
