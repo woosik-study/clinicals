@@ -31,13 +31,14 @@ The plain "White" and "Black" rows in prevalence.csv are not used, because trial
 include Hispanic participants and those rows are not confirmed to include them.
 
 A group or condition without usable patient data is "pending": it gets a trial share
-but no PPR.
+but no PPR. Type 2 diabetes and heart failure are pending even though prevalence.csv
+now has survey estimates for them, because PATIENT_MEASURE lists only the two cancers.
+Using those estimates is a follow up item in BACKLOG.md.
 
 Sensitivity check: for each group, the trial that contributed the most participants to
 that group is found and left out (from both the group count and the denominator), and
 the trial share and PPR are computed again. Readers can compare the two values to see
-how much one trial drives the result. Type 2 diabetes and heart failure are pending until prevalence.csv has
-patient counts by group for them.
+how much one trial drives the result.
 
 Writes ppr_by_condition.csv and docs/ppr.js (for the website).
 Run:  python3 build_ppr.py

@@ -8,7 +8,7 @@ Current numbers are on the site. This file explains the project and does not rep
 
 ## What the site shows now
 
-It covers breast cancer, prostate cancer, type 2 diabetes, and heart failure. A status line at the top says which comparisons are complete and which are waiting on patient data. It updates itself from the data.
+It covers breast cancer, prostate cancer, type 2 diabetes, and heart failure. The Data gaps page lists, for each condition and group, whether the patient comparison is shown. It updates itself from the data.
 
 - **Filters:** a button for each condition, a record type filter, and a study phase filter. A study phase is a stage of testing a drug, from small safety tests to large comparisons with existing care. The record type filter shows all records, only trials with a study phase, or only records with no phase listed, such as screening, behavioral, or device studies. All three filters change the summary stats, the charts, and the trial table. They do not change PPR.
 - **Summary stats:** number of trials, number of participants, share of trials that reported race, and share of participants who were female.
@@ -23,10 +23,10 @@ It covers breast cancer, prostate cancer, type 2 diabetes, and heart failure. A 
 
 ## PPR comparison
 
-The site compares trial participants with real patient populations using the **Participation to Prevalence Ratio (PPR)**. Breast and prostate cancer are on the site now. White and Black PPR are waiting on two SEER counts, and type 2 diabetes and heart failure are waiting on patient data. For each group, the site shows two numbers side by side:
+The site compares trial participants with real patient populations using the **Participation to Prevalence Ratio (PPR)**. Breast and prostate cancer are on the site now, for 5 of 6 groups each. The sixth group, More than one race, has no matching patient group. Type 2 diabetes and heart failure are not shown yet. We have patient estimates for both from national health surveys (CDC NHIS for diabetes, CDC NHANES for heart failure), but the script does not use them yet. They are a different kind of number from the cancer registry counts (records of diagnosed cases) behind the cancer comparisons, and we are still checking that the surveys' race and ethnicity groups match the trial groups. For each group, the site shows two numbers side by side:
 
 1. The group's share of trial participants, from ClinicalTrials.gov
-2. The group's share of people who have the condition, from NCI SEER for the cancers (CDC planned for diabetes and heart failure)
+2. The group's share of people who have the condition, from NCI SEER for the cancers. CDC survey estimates exist for diabetes and heart failure but are not used yet
 
 PPR is (1) divided by (2). A value below 1 means the group makes up a smaller share of trial participants than of patients. PPR uses only trials with all sites in the US and leaves participants with unknown race or ethnicity out of the shares. Each value appears next to a reference line at 1.0, and individual groups are not labeled. The participant charts stay global.
 
@@ -47,7 +47,7 @@ How trial groups are matched to SEER groups:
 
 The two Non-Hispanic SEER groups leave out Hispanic patients while the trial groups include them, so those two comparisons are approximate. For prostate cancer, trials also listed under breast cancer are left out.
 
-A group or condition shows as pending when `prevalence.csv` has no usable patient count for it. PPR needs each group's share of all patients, so a rate inside one group, such as cases per 100,000 people, cannot be used.
+A group or condition shows as pending when the script has no patient share it can use. That happens when `prevalence.csv` has no usable patient count for it, or when the patient numbers exist but the script does not read them yet, as with the survey estimates for type 2 diabetes and heart failure. PPR needs each group's share of all patients, so a rate inside one group, such as cases per 100,000 people, cannot be used.
 
 ## Data
 
