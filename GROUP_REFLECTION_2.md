@@ -54,15 +54,10 @@ Gates’s example of AI detecting a heart attack at a hospital without a special
 
 ## Section 3: Equity (Sneha)
 
-Target: about 230 words.
-
-Guiding questions:
-- Berry's ninth standard says a new tool should not disrupt anything good that already exists, including family and community relationships. Some reader letters replied that he was relying on his wife's unpaid typing. Whose costs stay invisible in our project? Think of the people who give time and take risks in trials, and patients who appear in neither dataset.
-- Gates says AI can improve life for people at every income level, but it will not do that automatically. Our site is free and public, but it is written only in English and asks readers to understand ratios. Who benefits from it, and who is left out?
-- The Learn page explains PPR ranges below 0.8 and above 1.2, while our charts label no group. Is leaving the judgment to readers more equitable, or does it leave them to interpret the numbers alone?
-- Which early course idea about identity or oppression helps explain why equity has to be designed in?
-
-[Write here]
+  Early in the quarter, Tatum’s discussion of systemic oppression helped me understand that treating everyone equally does not necessarily lead to equitable outcomes. Existing inequalities can prevent certain groups from benefiting from the same resources. This became especially relevant when developing our website and considering who would actually benefit from it.
+  Gates argues that AI has the potential to improve lives across all income levels, but these benefits are not guaranteed. Similarly, although our website is free and publicly available, it is only written in English and requires an understanding of statistics. These barriers could exclude some of the communities whose representation we are trying to improve. Our team also decided to explain PPR thresholds on our Learn page without directly labeling groups as underrepresented or overrepresented on our charts. While this allows users to form their own conclusions, it also assumes that everyone has the knowledge to interpret these numbers independently.
+  Berry’s discussion of technology also encouraged me to consider whose contributions and sacrifices often go unnoticed. Behind our data are real people who dedicate their time and take health risks by participating in clinical trials, as well as patients whose experiences may not be reflected in either dataset.
+  As someone interested in product design, this project taught me that equity requires more than making information available. I have a responsibility to consider who can access, understand, and benefit from the products I help create.
 
 ## Section 4: Technologists' responsibility and looking forward (Woosik)
 
