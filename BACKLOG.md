@@ -43,11 +43,11 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 | Host site on GitHub Pages | Woosik | Week 6 | ✅ Done 11/4 | |
 | Site pages and wireframe (rough layout) | Sanjana | Week 6 | ✅ Done 11/21 | [SITE_PLAN.md](SITE_PLAN.md) has the page structure, layouts, and the team's open questions with answers. The plan was built (next row). |
 | Redesign the site into six pages, easier to read and more accessible | Sanjana | Week 9 | ⚠️ Built 11/21, not merged | Home, Explore, Data gaps, Learn, Compare, About. Every chart says how many trials it uses and what is missing. Still to do: team review, a free accessibility checker (WAVE or axe), keyboard and screen reader check, and a look at the live data after deploy. See [SITE_PLAN.md](SITE_PLAN.md). |
-| Collect patient demographics per condition | Saurabi | Week 6, moved to Week 9 | ⚠️ Partial 11/14 | **Blocking PPR charts.** SEER counts for breast and prostate cancer are in `prevalence.csv` and feed 3 PPR groups each. Still needed: counts for White (includes Hispanic) and Black (includes Hispanic), patient counts or shares for type 2 diabetes and heart failure (the current rows are rates inside each group), and a check of the 29 rows marked verify. |
+| Collect patient demographics per condition | Saurabi | Week 6, moved to Week 9 | ⚠️ Partial 11/21 | Breast and prostate cancer SEER counts are complete, including White and Black (includes Hispanic), and feed 5 PPR groups each. Survey estimates for type 2 diabetes (27 rows, CDC NHIS) and heart failure (12 rows, CDC NHANES) were added 11/21. 9 heart failure rows are still marked `verify_source`. |
 | Resource list (10+ sources) | Saurabi | Through Week 9 | ⚠️ Partial | [RESEARCH.md](RESEARCH.md) has 25 unique sources with full citations. Still to do: put the list on the site. |
 | FDA Snapshots comparison section | Sanjana | Week 7 to 8, moved to Week 9 | ⚠️ Written 11/21, not merged | The section is now the Compare page, `docs/compare.html`, built from the draft table in [RESEARCH.md](RESEARCH.md). Still to do: check each claim against the FDA's own reports, which we could not open as PDFs. |
 | Explainer text (phases, PPR, data limits) | Sneha | Week 7 to 8, moved to Week 9 | ⚠️ Draft | Draft text is in Sneha's section of [RESEARCH.md](RESEARCH.md). The site still shows short placeholder text, now marked in `docs/index.html` for Sneha to replace and commit herself. |
-| PPR charts | Woosik | Week 7 to 9 | ⚠️ Partial 11/11 | Breast and prostate cancer are on the site. White and Black wait on two SEER counts per cancer. Type 2 diabetes and heart failure wait on patient data. |
+| PPR charts | Woosik | Week 7 to 9 | ⚠️ Partial 12/1 | Breast and prostate cancer are on the site for 5 of 6 groups each. Type 2 diabetes and heart failure are not shown, and the site explains why (issue #12). Using the survey estimates is a follow up in section 5. |
 | Make `build_ppr.py` read the new `prevalence.csv` format | Woosik | Week 8 | ✅ Done 11/16 | It crashed after the format change on 11/12. PPR values for breast and prostate cancer are unchanged. Groups and conditions without a usable patient share come out as pending. |
 | AI disclosure on the site | Woosik | Week 8 | ✅ Done 11/16 | Footer line and a paragraph in "How to read this" |
 | README contact and maintenance notes | Woosik | Week 8 | ✅ Done 11/16 | Contact is Woosik. Ongoing updates after finals: undecided. |
@@ -129,6 +129,7 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 - 11/30: Each "What is missing?" link now names its chart for screen reader users.
 - 11/30: Rewrote the "pending" wording for type 2 diabetes and heart failure on Explore, Data gaps, and Compare. It used to say patient counts were "still being added", but Saurabi added survey estimates on 11/21. They are not used yet because they are survey estimates, not registry counts, and their groups still need to be matched to the trials' groups (issue #12). The text for each condition is in `PENDING_WHY` in `docs/explore.js`. Update it when #12 is done. `README.md` and `docs/learn.html` still say "waiting" or "pending", and were left for their owners.
 - 11/30: Redesigned the trials table on Explore. The title now comes first with the trial ID below it, phase and race reporting are small labels, and a bar shows size against the largest trial. On a phone each trial is a card.
+- 12/1: Decided to explain why type 2 diabetes and heart failure have no PPR yet, instead of computing it before Dec 7 (issue #12). `README.md`, the `docs/learn.html` sentence, and the `build_ppr.py` notes now match the Data gaps page: survey estimates exist, they are a different kind of number from the cancer registry counts, and they are still being checked. No calculation changed.
 
 ---
 
@@ -260,6 +261,14 @@ A few large trials carry a lot of weight in these totals. The 10 largest trials 
 - **How much one trial matters:** for each group, `build_ppr.py` leaves out the trial that contributed the most participants to that group and computes the share and PPR again. The site shows both values and labels no group.
 - **Teammates' text:** Sneha's explainers are on `docs/learn.html` and Sanjana's comparison is on `docs/compare.html`. They write and commit the text themselves.
 
+**Decisions made (12/1)**
+- **Type 2 diabetes and heart failure PPR (issue #12):** not computed for the final submission. The site explains why instead. The survey estimates in `prevalence.csv` stay as they are, and `build_ppr.py` still reads only the two cancers.
+
+**Follow up: compute approximate PPR from survey estimates, labeled as approximate**
+- [ ] Nine heart failure rows are still marked `verify_source`. Check whether the twelve confirmed rows are enough.
+- [ ] The rows are survey based estimates (`derived_estimate`), and the cancer rows are SEER registry counts. If we use them, the site must say so next to the chart.
+- [ ] Group definitions differ between sources. Confirm each trial group to patient group match with Saurabi.
+
 **Next step on these decisions**
 - **Are there enough `us_only` trials?** Counts are in section 4. Decide on a rule for small groups before seeing any PPR values. Keeping only `us_only` trials leaves 18.8% of type 2 diabetes participants with known race, 25.6% for heart failure, 45.3% for prostate cancer, and 53.8% for breast cancer, compared with the global totals.
 - **Small groups:** the smallest counts are NHPI in prostate cancer (69), breast cancer (139), and heart failure (161), and AI/AN in prostate cancer (149). In some cases one trial supplies most of a group: NCT03270436 holds 76.7% of NHPI participants in type 2 diabetes, and NCT04259762 holds 55.7% of AI/AN participants in breast cancer. Decide whether the site should flag values like these. **Proposed 11/30:** the site now marks any PPR group with fewer than 1,000 participants, or with 40% or more of its participants from one trial, as "Interpret with care". Team to confirm or change the two limits (`CAUTION` in `docs/explore.js`).
@@ -309,6 +318,7 @@ The course requires us to submit AI conversations with the final deliverables. L
 | 11/17 | Woosik | Claude | Sources on the site, record type filter, PPR with the largest trial left out, status line, README updates, accessibility pass |
 | 11/21 | Sanjana | Claude | Site redesign into six pages, Data gaps page, FDA Snapshots Compare page, accessibility checks, site plan and backlog updates |
 | 11/30 | Sanjana | Claude | Resolving the git merge, "Interpret with care" notes on the patient comparison, CSV downloads, clearer "What is missing?" links |
+| 12/1 | Woosik | Claude | Making the README, Learn page, and script notes agree with the Data gaps page about type 2 diabetes and heart failure |
 
 ---
 
