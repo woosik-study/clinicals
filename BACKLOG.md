@@ -123,6 +123,13 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 - 11/17: Fixed link contrast, phone width, and keyboard focus. Marked slots in `docs/index.html` for Sneha's explainer text and Sanjana's FDA comparison.
 - 11/21: Sanjana redesigned the site as six pages (Home, Explore, Data gaps, Learn, Compare, About) to make it easier to read at a glance and more accessible. The professor asked us to show only complete data and make clear which data is missing, so each chart now says how many trials it uses and what was left out, and a new Data gaps page shows what is missing for each condition. Sneha's explainer text and the sources and AI sections moved unchanged to Learn and About. Wrote the Compare page for the FDA Snapshots comparison. Checked each page on desktop and a phone-sized view with a script that tests contrast, headings, labels, and tap target size. This is not a full accessibility audit.
 
+### Week 10 (11/30 to 12/6)
+- 11/30: Sanjana added "Interpret with care" notes to the patient comparison on Explore. A group is marked when fewer than 1,000 participants are in it, or when one trial supplies 40% or more of its participants. With the current data this marks 3 of the 10 groups: American Indian or Alaska Native in breast and prostate cancer, and Asian or Pacific Islander in prostate cancer. The limits are constants at the top of `docs/explore.js`. They are our own choice, so the team should confirm them (see section 5), and "About this chart" says so.
+- 11/30: Added two CSV downloads at the bottom of Explore: the chart numbers and one row per trial, for the condition and filters the reader picked. Titles that start with `=`, `+`, `-`, or `@` get a leading apostrophe so a spreadsheet does not run them as a formula.
+- 11/30: Each "What is missing?" link now names its chart for screen reader users.
+- 11/30: Rewrote the "pending" wording for type 2 diabetes and heart failure on Explore, Data gaps, and Compare. It used to say patient counts were "still being added", but Saurabi added survey estimates on 11/21. They are not used yet because they are survey estimates, not registry counts, and their groups still need to be matched to the trials' groups (issue #12). The text for each condition is in `PENDING_WHY` in `docs/explore.js`. Update it when #12 is done. `README.md` and `docs/learn.html` still say "waiting" or "pending", and were left for their owners.
+- 11/30: Redesigned the trials table on Explore. The title now comes first with the trial ID below it, phase and race reporting are small labels, and a bar shows size against the largest trial. On a phone each trial is a card.
+
 ---
 
 ## 3. How the data pipeline works
@@ -255,7 +262,7 @@ A few large trials carry a lot of weight in these totals. The 10 largest trials 
 
 **Next step on these decisions**
 - **Are there enough `us_only` trials?** Counts are in section 4. Decide on a rule for small groups before seeing any PPR values. Keeping only `us_only` trials leaves 18.8% of type 2 diabetes participants with known race, 25.6% for heart failure, 45.3% for prostate cancer, and 53.8% for breast cancer, compared with the global totals.
-- **Small groups:** the smallest counts are NHPI in prostate cancer (69), breast cancer (139), and heart failure (161), and AI/AN in prostate cancer (149). In some cases one trial supplies most of a group: NCT03270436 holds 76.7% of NHPI participants in type 2 diabetes, and NCT04259762 holds 55.7% of AI/AN participants in breast cancer. Decide whether the site should flag values like these.
+- **Small groups:** the smallest counts are NHPI in prostate cancer (69), breast cancer (139), and heart failure (161), and AI/AN in prostate cancer (149). In some cases one trial supplies most of a group: NCT03270436 holds 76.7% of NHPI participants in type 2 diabetes, and NCT04259762 holds 55.7% of AI/AN participants in breast cancer. Decide whether the site should flag values like these. **Proposed 11/30:** the site now marks any PPR group with fewer than 1,000 participants, or with 40% or more of its participants from one trial, as "Interpret with care". Team to confirm or change the two limits (`CAUTION` in `docs/explore.js`).
 
 **Decisions for the team**
 - **Broad search:** the condition search also returns trials that are not mainly about that condition. Decide whether to narrow it.
@@ -301,6 +308,7 @@ The course requires us to submit AI conversations with the final deliverables. L
 | 11/16 | Woosik | Claude | PPR script fix, AI disclosure, daily data refresh and safety checks, group reflection skeleton, Progress Update #4 draft and Gantt chart |
 | 11/17 | Woosik | Claude | Sources on the site, record type filter, PPR with the largest trial left out, status line, README updates, accessibility pass |
 | 11/21 | Sanjana | Claude | Site redesign into six pages, Data gaps page, FDA Snapshots Compare page, accessibility checks, site plan and backlog updates |
+| 11/30 | Sanjana | Claude | Resolving the git merge, "Interpret with care" notes on the patient comparison, CSV downloads, clearer "What is missing?" links |
 
 ---
 

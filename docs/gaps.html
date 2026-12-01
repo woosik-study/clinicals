@@ -39,11 +39,17 @@
   </section>
 
   <section class="card" aria-labelledby="patient-h">
-    <h2 id="patient-h">Patient data: what the comparison is waiting for</h2>
+    <h2 id="patient-h">Patient data: what the comparison still needs</h2>
     <p class="sub">The patient comparison needs both a trial share and a patient share for the same group. We only show it when both are complete.</p>
     <div class="tablewrap" tabindex="0" role="region" aria-label="Patient comparison status by condition and group">
       <table class="matrix" id="patient"></table>
     </div>
+    <details>
+      <summary>Why are type 2 diabetes and heart failure not shown?</summary>
+      <div class="body">
+        <p>We have a first set of patient estimates for both, calculated by our team from national health surveys (CDC NHIS for diabetes, CDC NHANES for heart failure). We have not used them yet. The cancer comparisons use cancer registry counts, so the two kinds of numbers are not the same, and we are still checking that the survey's race and ethnicity groups match the groups the trials use.</p>
+      </div>
+    </details>
     <details>
       <summary>Why some groups have no match</summary>
       <div class="body">

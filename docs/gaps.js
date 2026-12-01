@@ -18,7 +18,7 @@ $("matrix").innerHTML = `<caption class="sr">Share of each condition's trials th
     return `<tr><th scope="row">${name}<div class="muted" style="font-weight:400;font-size:.85rem">${fmt(rows.length)} trials</div></th>${cols.map(([, f]) => cell(f(c), c.n)).join("")}</tr>`;
   }).join("") + `</tbody>`;
 
-const label = {computed: ["Shown", "ok"], pending: ["Waiting for patient data", "wait"], no_patient_group: ["No matching patient group", "none"]};
+const label = {computed: ["Shown", "ok"], pending: ["Not shown yet", "wait"], no_patient_group: ["No matching patient group", "none"]};
 $("patient").innerHTML = `<caption class="sr">Patient comparison status for each condition and group</caption><thead><tr><th scope="col">Condition</th><th scope="col">Group</th><th scope="col">Status</th></tr></thead><tbody>` +
   Object.entries(CONDS).map(([key, name]) => {
     const rs = PPR.filter(r => r.condition === key);
