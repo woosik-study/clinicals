@@ -69,7 +69,7 @@
   </section>
 
   <nav class="onpage" aria-label="On this page"><span>Jump to:</span>
-    <a href="#race">Race</a><a href="#ppr">Compared with patients</a><a href="#ethnicity">Ethnicity</a><a href="#age">Age</a><a href="#trials">Trials</a>
+    <a href="#race">Race</a><a href="#ppr">Compared with patients</a><a href="#ethnicity">Ethnicity</a><a href="#age">Age</a><a href="#trials">Trials</a><a href="#download">Download</a>
   </nav>
 
   <section class="card" id="race" aria-labelledby="race-h">
@@ -94,6 +94,7 @@
     <details>
       <summary>About this chart</summary>
       <div class="body">
+        <p><strong>"Interpret with care."</strong> A group is marked when it has fewer than 1,000 participants in the trials used, or when one trial supplies 40% or more of its participants. These limits are our own choice, not a standard. A mark does not say the value is wrong. It says a few people or one trial could be moving it, which the hollow marker also shows.</p>
         <p>The dashed line marks 1.0, where the two shares are equal. The hollow marker shows the same value with the single trial that contributed the most participants to that group left out, so you can see how much one trial moves the result. It uses every record with all sites in the US, whatever the record type and phase filters are set to. <a href="learn.html#ppr">What is PPR?</a></p>
         <p class="src">Sources: trial shares from the <a href="https://clinicaltrials.gov/data-api/api">ClinicalTrials.gov API</a>, using trials with all sites in the US. Patient shares from <a href="https://seer.cancer.gov/statistics-network/explorer/">NCI SEER*Explorer</a>, new cases from 2019 to 2023. Method: <a href="https://github.com/woosik-study/clinicals/blob/main/build_ppr.py">build_ppr.py</a>.</p>
       </div>
@@ -135,9 +136,19 @@
   <section class="card" id="trials" aria-labelledby="trials-h">
     <h2 id="trials-h">Largest trials</h2>
     <p class="sub" id="trials-head"></p>
-    <div class="tablewrap" tabindex="0" role="region" aria-label="Largest trials in this view"><table id="trials-table"><caption class="sr">The largest trials in this view</caption><thead><tr><th scope="col">Trial</th><th scope="col">Phase</th><th scope="col">Start</th><th scope="col" class="num">Participants</th><th scope="col">Race reported</th></tr></thead><tbody></tbody></table></div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Largest trials in this view"><table id="trials-table" class="trials" role="table"><caption class="sr">The largest trials in this view</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Trial</th><th scope="col" role="columnheader">Phase</th><th scope="col" role="columnheader">Start</th><th scope="col" role="columnheader">Participants</th><th scope="col" role="columnheader">Race reported</th></tr></thead><tbody role="rowgroup"></tbody></table></div>
     <button type="button" class="btn" id="more-trials" hidden>Show the 50 largest</button>
     <p class="src">Source: the <a href="https://clinicaltrials.gov/data-api/api">ClinicalTrials.gov API</a>. Each trial links to its page there. Participants is the number in the baseline table, or the enrollment count if the table has none.</p>
+  </section>
+
+  <section class="card" id="download" aria-labelledby="dl-h">
+    <h2 id="dl-h">Download this view</h2>
+    <p class="sub">Download what is on this page for the condition and filters you picked. The files open in Excel or Google Sheets.</p>
+    <div class="btns">
+      <button type="button" class="btn" id="dl-chart">Download chart numbers (CSV)</button>
+      <button type="button" class="btn" id="dl-trials">Download every trial in this view (CSV)</button>
+    </div>
+    <p class="src" id="dl-note"></p>
   </section>
 </div>
 </main>
