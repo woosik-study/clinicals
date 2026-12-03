@@ -61,6 +61,7 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 | Progress Update #4 | All | Week 8 | ⚠️ Draft | Gantt chart and text are drafted. Decide who submits. |
 | Group Reflection #1 | All | Due 11/22 | ✅ Written 11/21 | [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md). All four sections are in: Woosik 11/17, Sneha 11/20, Sanjana and Saurabi 11/21. |
 | Group Reflection #2 | All | Due 11/30 | ⚠️ Section 1 empty as of 12/2 | [GROUP_REFLECTION_2.md](GROUP_REFLECTION_2.md). Sections 2 (Saurabi), 3 (Sneha), and 4 (Woosik) are in. Section 1 (Sanjana) still says "[Write here]". |
+| Final presentation | All | Due 12/7 | ⚠️ Slides done 12/2 | [presentation.pdf](presentation.pdf). Parts: Woosik slides 1 to 3, Saurabi 4 and 5, Sneha 6 to 8, Sanjana 9 to 11. Each member writes and records their own part by Saturday 12/5. Video, slides, and transcript due 12/7. |
 | Outreach email | All | Due 11/30, sent during Week 10 | ❌ | |
 | Team review and edits | All | Week 9 | ❌ | |
 | Final polish, submission, AI chat logs | All | Week 10 to Finals | ❌ | |
