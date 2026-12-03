@@ -6,6 +6,28 @@ Clinical trials produce much of the evidence behind which treatments reach the p
 
 Current numbers are on the site. This file explains the project and does not repeat them, because the site refreshes its trial data every day.
 
+## Quick start
+
+To view the site on your own computer, you need only Git and a web browser. You do not need Python or a connection to ClinicalTrials.gov. In a terminal, run:
+
+```bash
+git clone https://github.com/woosik-study/clinicals.git
+cd clinicals
+```
+
+Without Git, open the repo on GitHub, click **Code**, then **Download ZIP**, and unzip it.
+
+Then open `docs/index.html` in a web browser, for example by double clicking it. The site runs on the data snapshot saved in the repo, and each page shows the snapshot date as "Data updated".
+
+To rebuild the site files from that snapshot, you also need Python 3.7 or newer. The scripts use only Python's standard library, so there is nothing to install. From the `clinicals` folder, run:
+
+```bash
+python3 build_site_data.py
+python3 build_ppr.py
+```
+
+On Windows, type `python` instead of `python3`. The first command prints how many trials it wrote. The second prints a table with a PPR value or "pending" for each condition and group. Reload the page to see the result. To download fresh trial data first, see [Run the refresh yourself](#run-the-refresh-yourself).
+
 ## What the site shows now
 
 It covers breast cancer, prostate cancer, type 2 diabetes, and heart failure. The Data gaps page lists, for each condition and group, whether the patient comparison is shown. It updates itself from the data.
@@ -17,8 +39,8 @@ It covers breast cancer, prostate cancer, type 2 diabetes, and heart failure. Th
 - **Average age:** how trials are spread across average age ranges. Averages mix means and medians.
 - **PPR:** for breast and prostate cancer, each group's share of trial participants compared with its share of patients, next to a reference line at 1.0. Uses only trials with all sites in the US. A second, hollow marker shows each value with the single largest trial for that group left out.
 - **Race reporting:** a bar chart of how many trials used standard categories, used their own categories, or did not report race.
-- **Trial table:** the 50 largest trials in the current view, each linked to its ClinicalTrials.gov page. A trial listed under another condition says so.
-- **Sources:** a line under every chart saying which data and filters it uses, plus a "Sources and methods" section that links to this README and to [RESEARCH.md](RESEARCH.md).
+- **Trial table:** the 10 largest trials in the current view, with a button to show the 50 largest, each linked to its ClinicalTrials.gov page. A trial listed under another condition says so.
+- **Sources:** a line under every chart saying which data and filters it uses, plus a "Sources and methods" section on the About page that links to this README and to [RESEARCH.md](RESEARCH.md).
 - **Explainers:** short notes on study phases, PPR, the limits of the data, and how we used AI.
 
 ## PPR comparison
@@ -94,8 +116,9 @@ Each trial's race reporting is labeled `omb` (standard categories), `customized`
 | [`SITE_PLAN.md`](SITE_PLAN.md) | Plan for the final site's pages, with a rough layout of each |
 | [`RESEARCH.md`](RESEARCH.md) | Shared list of sources and key findings for the site's resource list |
 | [`GROUP_REFLECTION_1.md`](GROUP_REFLECTION_1.md) | Our group reflection on accountability, one section per member |
-| `Clinical Trials.csv` | Saurabi's hand picked sample of 11 trials, with condition, phase, status, enrollment, and eligibility. The site and the scripts do not use it |
-| `Clinical Trial Demographics.csv` | Participant demographics for the same hand picked trials, as reported on each trial's page. The site and the scripts do not use it |
+| [`GROUP_REFLECTION_2.md`](GROUP_REFLECTION_2.md) | Our group reflection on power, representation, and equity, one section per member |
+| `eligible_clinical_trials.csv` | Saurabi's hand picked sample of 21 completed trials across the four conditions, with condition, phase, status, completion date, enrollment, eligibility, and a link. The site and the scripts do not use it |
+| `clinical_trial_demographics.csv` | Participant demographics for the same 21 trials, as reported on each trial's page, with one row per trial and group (226 rows). The site and the scripts do not use it |
 
 ## Refresh the data
 
@@ -107,7 +130,7 @@ If a safety check fails, the job stops and the live site keeps its previous data
 
 ### Run the refresh yourself
 
-You need Python 3.7 or newer and an internet connection. The scripts use only the standard library, so there is nothing to install. In a terminal, run:
+You need Python 3.7 or newer and an internet connection that can reach clinicaltrials.gov. The scripts use only the standard library, so there is nothing to install. In a terminal, run:
 
 ```bash
 git clone https://github.com/woosik-study/clinicals.git
@@ -117,7 +140,7 @@ python3 build_site_data.py
 python3 build_ppr.py
 ```
 
-On Windows, type `python` instead of `python3`. The download can take a few minutes and prints its progress. Then open `docs/index.html` in a browser. The "Data updated" line near the top of each page shows the time of your download. If you skip the download, the last two commands still work on the snapshot in the repo.
+On Windows, type `python` instead of `python3`. The download took about 20 seconds in our daily job and prints its progress. If ClinicalTrials.gov cannot be reached, the script retries for a short while, then stops with an error that starts with `RuntimeError: failed:`. It changes no files when that happens, so the last two commands still work on the snapshot in the repo. Then open `docs/index.html` in a browser. The "Data updated" line near the top of each page shows the time of your download.
 
 When new patient counts are added to `prevalence.csv`, run only `python3 build_ppr.py`.
 
@@ -151,12 +174,14 @@ git checkout -- trials_raw trials_clean.csv summary_by_condition.csv data_update
 What the data and the site cannot tell you:
 
 - The data covers only trials with posted results on ClinicalTrials.gov.
+- Only trials that started in 2010 or later are included. The participant charts include trials from every country, while PPR uses only trials with all sites in the US and compares them with US patient data.
 - Trials that report race in their own custom categories are left out of the race charts.
 - About 27% of records have no study phase. ClinicalTrials.gov uses "Not Applicable" for trials without FDA defined phases, such as device or behavioral studies. Some of these are very large, so they can move the totals a lot. The record type filter shows the numbers with or without them.
 - Some PPR values rest on few participants or mostly on one trial. The site shows each value with and without the largest trial so readers can judge this.
 - SEER counts new cases, not people living with a condition.
 - SEER treats Hispanic as a separate group, while trials record Hispanic origin as ethnicity, separately from race. Trial and SEER race groups therefore do not match exactly.
 - Trials listed under two conditions count in each condition.
+- The site does not rate trials or give medical advice. A PPR value does not by itself show whether a trial was fair or well run.
 - Numbers change as trials post new results. Figures in our reflections and presentation reflect the snapshot date we cite, so the live site can differ from them.
 
 ## Sources
