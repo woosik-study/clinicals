@@ -118,6 +118,7 @@ Each trial's race reporting is labeled `omb` (standard categories), `customized`
 | [`GROUP_REFLECTION_1.md`](GROUP_REFLECTION_1.md) | Our group reflection on accountability, one section per member |
 | [`GROUP_REFLECTION_2.md`](GROUP_REFLECTION_2.md) | Our group reflection on power, representation, and equity, one section per member |
 | [`presentation.pdf`](presentation.pdf) | Slides for our final presentation video |
+| `presentation_video/` | Each member's recorded part of the final presentation, numbered in speaking order |
 | `eligible_clinical_trials.csv` | Saurabi's hand picked sample of 21 completed trials across the four conditions, with condition, phase, status, completion date, enrollment, eligibility, and a link. The site and the scripts do not use it |
 | `clinical_trial_demographics.csv` | Participant demographics for the same 21 trials, as reported on each trial's page, with one row per trial and group (226 rows). The site and the scripts do not use it |
 
