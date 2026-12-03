@@ -50,14 +50,14 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 | PPR charts | Woosik | Week 7 to 9 | ⚠️ Partial 12/1 | Breast and prostate cancer are on the site for 5 of 6 groups each. Type 2 diabetes and heart failure are not shown, and the site explains why (issue #12). Using the survey estimates is a follow up in section 5. |
 | Make `build_ppr.py` read the new `prevalence.csv` format | Woosik | Week 8 | ✅ Done 11/16 | It crashed after the format change on 11/12. PPR values for breast and prostate cancer are unchanged. Groups and conditions without a usable patient share come out as pending. |
 | AI disclosure on the site | Woosik | Week 8 | ✅ Done 11/16 | Footer line on every page and a "How we used AI" section on the About page. The 11/21 redesign replaced the old "How to read this" section. |
-| README contact and maintenance notes | Woosik | Week 8 | ✅ Done 11/16 | Contact is Woosik. Ongoing updates after finals: undecided. |
+| README contact and maintenance notes | Woosik | Week 8 | ✅ Done 11/16 | Contact is Woosik. Ongoing updates: none after the course ends on 12/11, decided 12/2. |
 | Daily data refresh (GitHub Actions) | Woosik | Week 8 | ✅ Live 11/17 | Pages source switched to GitHub Actions 11/17. Runs daily and on every push to `main`. See section 3. |
 | Sources and methods on the site | Woosik | Week 8 | ✅ Done 11/17 | Source line under every chart, a "Sources and methods" section on the About page, contact in the footer, and maintenance under "Contact and upkeep" on the About page |
 | Record type filter (with or without study phase) | Woosik | Week 8 | ✅ Done 11/17 | Changes stats, charts, and table. Does not change PPR (see section 5) |
 | PPR with the largest trial left out | Woosik | Week 8 | ✅ Done 11/17 | Shown as a hollow marker next to each PPR value |
 | Status line instead of "Prototype" | Woosik | Week 8 | ✅ Done 11/17, replaced 11/21 | Built from the PPR data. The 11/21 redesign removed the banner, and the Data gaps page now shows which comparisons are complete. |
 | Accessibility and phone check | Woosik | Week 8 | ✅ Done 11/17 | Link contrast, phone width, keyboard focus, and condition button roles fixed. Automated check (axe) finds no issues |
-| Invite instructor and TA as repo collaborators | Woosik | Week 8 | ❌ Not done | Not done as of 12/2. Only the four team members have access. Required for the final submission. |
+| Invite instructor and TA as repo collaborators | Woosik | Week 8 | ⏳ Invited 12/2 | Invited 12/2, waiting for them to accept. |
 | Progress Update #4 | All | Week 8 | ⚠️ Draft | Gantt chart and text are drafted. Decide who submits. |
 | Group Reflection #1 | All | Due 11/22 | ✅ Written 11/21 | [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md). All four sections are in: Woosik 11/17, Sneha 11/20, Sanjana and Saurabi 11/21. |
 | Group Reflection #2 | All | Due 11/30 | ⚠️ Section 1 empty as of 12/2 | [GROUP_REFLECTION_2.md](GROUP_REFLECTION_2.md). Sections 2 (Saurabi), 3 (Sneha), and 4 (Woosik) are in. Section 1 (Sanjana) still says "[Write here]". |
@@ -292,7 +292,7 @@ A few large trials carry a lot of weight in these totals. The 10 largest trials 
 
 **Process**
 - **Research tasks:** Sanjana, Saurabi, and Sneha to confirm status on the board.
-- **Updates after finals:** undecided. GitHub pauses scheduled jobs after 60 days with no activity in the repo, so the daily refresh stops on its own unless someone keeps the repo active.
+- **Updates after finals:** decided 12/2. The team will not update this project after the course ends on 12/11. The daily refresh may keep running for a while with nobody monitoring it, until GitHub pauses it after 60 days with no activity in the repo.
 - **Type 2 diabetes patient data:** resolved 11/21. Saurabi replaced the all diabetes rows with type 2 estimates from CDC NHIS (see [RESEARCH.md](RESEARCH.md)). Using them is the follow up under "Decisions made (12/1)".
 - **Hand picked trials:** decide how the 21 trials in `eligible_clinical_trials.csv` will be used on the site. One row (NCT03565835) links to a different trial (NCT02854436).
 

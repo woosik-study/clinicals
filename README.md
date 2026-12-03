@@ -196,7 +196,7 @@ We used AI tools (Claude) to help write code and edit text. The team reviewed al
 
 - **Last updated:** the live site refreshes its trial data every day and shows the time as "Data last updated". The data files in this repo are a manual snapshot from 2026-11-04.
 - **Daily refresh:** GitHub pauses scheduled jobs in a repo that has had no activity for 60 days. After that, someone on the team has to turn the job back on from the Actions tab.
-- **Ongoing updates:** undecided. The team has not decided yet whether to keep updating the site after finals week.
+- **Ongoing updates:** none. After the course ends on December 11, 2026, the team will not update this project. No one will add features, fix issues, or check the numbers after that date. The automated daily data refresh may keep running for a while, but nobody monitors it, and GitHub pauses scheduled jobs after 60 days without repository activity. The "Data updated" date on the site shows when the data last refreshed.
 - **Contact:** see Contact below
 
 ## Contact
