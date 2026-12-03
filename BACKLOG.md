@@ -42,25 +42,25 @@ This file tracks what we have done, how we did it, and what is left. Update it w
 | Build charts and filters | Woosik | Week 7 to 8 | ✅ First version 11/4 | Ethnicity and average age charts added 11/11. Record type filter added 11/17. |
 | Host site on GitHub Pages | Woosik | Week 6 | ✅ Done 11/4 | |
 | Site pages and wireframe (rough layout) | Sanjana | Week 6 | ✅ Done 11/21 | [SITE_PLAN.md](SITE_PLAN.md) has the page structure, layouts, and the team's open questions with answers. The plan was built (next row). |
-| Redesign the site into six pages, easier to read and more accessible | Sanjana | Week 9 | ⚠️ Built 11/21, not merged | Home, Explore, Data gaps, Learn, Compare, About. Every chart says how many trials it uses and what is missing. Still to do: team review, a free accessibility checker (WAVE or axe), keyboard and screen reader check, and a look at the live data after deploy. See [SITE_PLAN.md](SITE_PLAN.md). |
+| Redesign the site into six pages, easier to read and more accessible | Sanjana | Week 9 | ⚠️ Merged 11/21 (pull request #7) | Home, Explore, Data gaps, Learn, Compare, About. Every chart says how many trials it uses and what is missing. Still to do: team review, a free accessibility checker (WAVE or axe), keyboard and screen reader check, and a look at the live data after deploy. See [SITE_PLAN.md](SITE_PLAN.md). |
 | Collect patient demographics per condition | Saurabi | Week 6, moved to Week 9 | ⚠️ Partial 11/21 | Breast and prostate cancer SEER counts are complete, including White and Black (includes Hispanic), and feed 5 PPR groups each. Survey estimates for type 2 diabetes (27 rows, CDC NHIS) and heart failure (12 rows, CDC NHANES) were added 11/21. 9 heart failure rows are still marked `verify_source`. |
-| Resource list (10+ sources) | Saurabi | Through Week 9 | ⚠️ Partial | [RESEARCH.md](RESEARCH.md) has 25 unique sources with full citations. Still to do: put the list on the site. |
-| FDA Snapshots comparison section | Sanjana | Week 7 to 8, moved to Week 9 | ⚠️ Written 11/21, not merged | The section is now the Compare page, `docs/compare.html`, built from the draft table in [RESEARCH.md](RESEARCH.md). Still to do: check each claim against the FDA's own reports, which we could not open as PDFs. |
-| Explainer text (phases, PPR, data limits) | Sneha | Week 7 to 8, moved to Week 9 | ⚠️ Draft | Draft text is in Sneha's section of [RESEARCH.md](RESEARCH.md). The site still shows short placeholder text, now marked in `docs/index.html` for Sneha to replace and commit herself. |
+| Resource list (10+ sources) | Saurabi | Through Week 9 | ⚠️ Partial | [RESEARCH.md](RESEARCH.md) has 32 unique sources as of 12/2. 28 have author, title, date, and link. 4 are missing a date: the two SEER Explorer rows, ICER, and American Pharmaceutical Review. The About page links to the list. |
+| FDA Snapshots comparison section | Sanjana | Week 7 to 8, moved to Week 9 | ⚠️ Merged 11/21 (pull request #7) | The section is now the Compare page, `docs/compare.html`, built from the draft table in [RESEARCH.md](RESEARCH.md). Still to do: check each claim against the FDA's own reports, which we could not open as PDFs. |
+| Explainer text (phases, PPR, data limits) | Sneha | Week 7 to 8, moved to Week 9 | ✅ Done 11/20 | Sneha's explainers are on the Learn page, `docs/learn.html`. |
 | PPR charts | Woosik | Week 7 to 9 | ⚠️ Partial 12/1 | Breast and prostate cancer are on the site for 5 of 6 groups each. Type 2 diabetes and heart failure are not shown, and the site explains why (issue #12). Using the survey estimates is a follow up in section 5. |
 | Make `build_ppr.py` read the new `prevalence.csv` format | Woosik | Week 8 | ✅ Done 11/16 | It crashed after the format change on 11/12. PPR values for breast and prostate cancer are unchanged. Groups and conditions without a usable patient share come out as pending. |
-| AI disclosure on the site | Woosik | Week 8 | ✅ Done 11/16 | Footer line and a paragraph in "How to read this" |
+| AI disclosure on the site | Woosik | Week 8 | ✅ Done 11/16 | Footer line on every page and a "How we used AI" section on the About page. The 11/21 redesign replaced the old "How to read this" section. |
 | README contact and maintenance notes | Woosik | Week 8 | ✅ Done 11/16 | Contact is Woosik. Ongoing updates after finals: undecided. |
 | Daily data refresh (GitHub Actions) | Woosik | Week 8 | ✅ Live 11/17 | Pages source switched to GitHub Actions 11/17. Runs daily and on every push to `main`. See section 3. |
-| Sources and methods on the site | Woosik | Week 8 | ✅ Done 11/17 | Source line under every chart, a "Sources and methods" section, and contact and maintenance in the footer |
+| Sources and methods on the site | Woosik | Week 8 | ✅ Done 11/17 | Source line under every chart, a "Sources and methods" section on the About page, contact in the footer, and maintenance under "Contact and upkeep" on the About page |
 | Record type filter (with or without study phase) | Woosik | Week 8 | ✅ Done 11/17 | Changes stats, charts, and table. Does not change PPR (see section 5) |
 | PPR with the largest trial left out | Woosik | Week 8 | ✅ Done 11/17 | Shown as a hollow marker next to each PPR value |
-| Status line instead of "Prototype" | Woosik | Week 8 | ✅ Done 11/17 | Built from the PPR data, so it updates itself when patient data arrives |
+| Status line instead of "Prototype" | Woosik | Week 8 | ✅ Done 11/17, replaced 11/21 | Built from the PPR data. The 11/21 redesign removed the banner, and the Data gaps page now shows which comparisons are complete. |
 | Accessibility and phone check | Woosik | Week 8 | ✅ Done 11/17 | Link contrast, phone width, keyboard focus, and condition button roles fixed. Automated check (axe) finds no issues |
-| Invite instructor and TA as repo collaborators | Woosik | Week 8 | ❓ To check | Required for the final submission |
+| Invite instructor and TA as repo collaborators | Woosik | Week 8 | ❌ Not done | Not done as of 12/2. Only the four team members have access. Required for the final submission. |
 | Progress Update #4 | All | Week 8 | ⚠️ Draft | Gantt chart and text are drafted. Decide who submits. |
 | Group Reflection #1 | All | Due 11/22 | ✅ Written 11/21 | [GROUP_REFLECTION_1.md](GROUP_REFLECTION_1.md). All four sections are in: Woosik 11/17, Sneha 11/20, Sanjana and Saurabi 11/21. |
-| Group Reflection #2 | All | Due 11/30 | ⚠️ Skeleton 11/29 | [GROUP_REFLECTION_2.md](GROUP_REFLECTION_2.md). Section 4 (Woosik) drafted. Sections 1 (Sanjana), 2 (Saurabi), and 3 (Sneha) are due Monday 11/30 at 6pm. |
+| Group Reflection #2 | All | Due 11/30 | ⚠️ Section 1 empty as of 12/2 | [GROUP_REFLECTION_2.md](GROUP_REFLECTION_2.md). Sections 2 (Saurabi), 3 (Sneha), and 4 (Woosik) are in. Section 1 (Sanjana) still says "[Write here]". |
 | Outreach email | All | Due 11/30, sent during Week 10 | ❌ | |
 | Team review and edits | All | Week 9 | ❌ | |
 | Final polish, submission, AI chat logs | All | Week 10 to Finals | ❌ | |
@@ -293,8 +293,8 @@ A few large trials carry a lot of weight in these totals. The 10 largest trials 
 **Process**
 - **Research tasks:** Sanjana, Saurabi, and Sneha to confirm status on the board.
 - **Updates after finals:** undecided. GitHub pauses scheduled jobs after 60 days with no activity in the repo, so the daily refresh stops on its own unless someone keeps the repo active.
-- **Type 2 diabetes patient data:** the CDC rows in `prevalence.csv` are listed under "diabetes" and cover all diabetes, not only type 2. Decide whether that is an acceptable comparison before using them.
-- **Hand picked trials:** decide how the 11 trials in `Clinical Trials.csv` will be used on the site. One row (NCT03565835) links to a different trial (NCT02854436).
+- **Type 2 diabetes patient data:** resolved 11/21. Saurabi replaced the all diabetes rows with type 2 estimates from CDC NHIS (see [RESEARCH.md](RESEARCH.md)). Using them is the follow up under "Decisions made (12/1)".
+- **Hand picked trials:** decide how the 21 trials in `eligible_clinical_trials.csv` will be used on the site. One row (NCT03565835) links to a different trial (NCT02854436).
 
 ---
 
